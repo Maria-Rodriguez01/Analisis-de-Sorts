@@ -6,12 +6,12 @@ Este proyecto implementa y analiza seis algoritmos de ordenamiento utilizando Ja
 
 Se implementaron los siguientes algoritmos:
 
-- Insertion Sort (Ordenamiento por Inserción)
-- Selection Sort (Ordenamiento por Selección)
-- Bubble Sort (Ordenamiento de Burbuja)
-- Merge Sort (Ordenamiento por Mezcla)
-- Heap Sort (Ordenamiento por Montículo)
-- Quick Sort (Ordenamiento Rápido)
+- Insertion Sort 
+- Selection Sort
+- Bubble Sort 
+- Merge Sort 
+- Heap Sort 
+- Quick Sort 
 
 ## Objetivo
 
@@ -29,7 +29,7 @@ Escogi este lenguaje ya que es facil implementar los algoritmos. Por otra parte 
 ## Estructura del Proyecto
 
 ```text
-SortingProject/
+Analisis-de-Sorts/
 ├──ExceldeResultados.xlsx
 ├──Codigo/
    │
